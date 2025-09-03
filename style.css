@@ -52,3 +52,47 @@ h1 {
 .favoritar-btn:hover {
   color: gold;
 }
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px auto;
+  justify-content: center;
+  max-width: 600px;
+}
+
+form input, form button {
+  padding: 8px;
+  font-size: 14px;
+}
+
+form button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+form button:hover {
+  background: #45a049;
+}
+
+/* Botão de restaurar base inicial */
+#reset-btn {
+  display: block;
+  margin: 0 auto 20px auto; /* centraliza e dá espaço abaixo */
+  background-color: #dc3545;
+  color: #fff;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+#reset-btn:hover {
+  background-color: #a71d2a;
+}

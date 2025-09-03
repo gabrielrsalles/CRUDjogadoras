@@ -8,10 +8,24 @@
 </head>
 
     <body>
+        <button id="reset-btn">Restaurar Base Inicial</button>
+        
         <h1>Cadastro de Jogadoras</h1>
 
-        <!-- Aqui os cards vão ser renderizados -->
-        <div id="lista-jogadoras" class="cards-container"></div>
+        <h2>Adicionar Jogadora</h2>
+            <form id="form-jogadora">
+            <input type="text" id="nome" placeholder="Nome" required>
+            <input type="text" id="posicao" placeholder="Posição" required>
+            <input type="text" id="clube" placeholder="Clube" required>
+            <input type="number" id="gols" placeholder="Gols" min="0" required>
+            <input type="number" id="assistencias" placeholder="Assistências" min="0" required>
+            <input type="number" id="jogos" placeholder="Jogos" min="0" required>
+            <input type="text" id="foto" placeholder="URL da foto" required>
+            <button type="submit">Adicionar</button>
+            </form>
+
+            <!-- Onde os cards aparecem -->
+            <div id="lista-jogadoras" class="cards-container"></div>
 
         <script src="script.js"></script>
     </body>
